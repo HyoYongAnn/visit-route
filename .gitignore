@@ -1,0 +1,13 @@
+# 허용 목록 방식: 아래에 적은 파일만 올라간다. 공개 저장소라 개인정보 파일이 실수로 섞이지 않게.
+# 절대 추가하지 말 것: people.csv, geocache.json, db/, fails.csv, kakao_key.txt,
+#   site_password.txt, start_address.txt, graph.json(방문지 근처 도로만 남겨 위치가 드러남), 원본 xlsx
+/*
+!/.gitignore
+!/CLAUDE.md
+!/index.html
+!/gate.js
+!/build_site.ps1
+!/build_graph.ps1
+!/geocode.ps1
+!/basemap.json
+!/docs/
